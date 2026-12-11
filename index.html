@@ -57,6 +57,7 @@
        FIXED MINIMAL NAVIGATION BAR
        ========================================================================== -->
   <header id="siteNav" class="site-nav">
+    <div id="scrollProgress" class="scroll-progress-bar" aria-hidden="true"></div>
     <div class="site-container h-full flex items-center justify-between">
       <!-- Left: Wordmark -->
       <a href="#home" class="text-sm font-medium tracking-tight text-[#111111] hover:opacity-65 transition-opacity">
@@ -131,28 +132,28 @@
       <div class="hero-grid" aria-hidden="true"></div>
 
       <!-- Monochrome Architectural Centerpiece (Star Schema & Telemetry Reticle) -->
-      <div class="hero-centerpiece" aria-hidden="true">
+      <div id="heroCenterpiece" class="hero-centerpiece" aria-hidden="true">
         <svg viewBox="0 0 900 620" class="w-[92%] max-w-4xl h-auto opacity-85" fill="none" xmlns="http://www.w3.org/2000/svg">
           <!-- Outer Orbital Telemetry Rings -->
-          <circle cx="450" cy="285" r="245" stroke="#111111" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 6"/>
-          <circle cx="450" cy="285" r="180" stroke="#111111" stroke-opacity="0.12" stroke-width="1"/>
+          <circle class="hero-orbit-ring" cx="450" cy="285" r="245" stroke="#111111" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 6"/>
+          <circle class="hero-orbit-ring-reverse" cx="450" cy="285" r="180" stroke="#111111" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="14 8"/>
           <circle cx="450" cy="285" r="112" stroke="#006b58" stroke-opacity="0.24" stroke-width="1.2"/>
 
           <!-- Radial Star-Schema Dimension Vectors -->
-          <line x1="450" y1="285" x2="215" y2="155" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
-          <line x1="450" y1="285" x2="685" y2="165" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
-          <line x1="450" y1="285" x2="235" y2="410" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
-          <line x1="450" y1="285" x2="675" y2="405" stroke="#006b58" stroke-opacity="0.32" stroke-width="1.2"/>
+          <line class="hero-vector-draw" x1="450" y1="285" x2="215" y2="155" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
+          <line class="hero-vector-draw" x1="450" y1="285" x2="685" y2="165" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
+          <line class="hero-vector-draw" x1="450" y1="285" x2="235" y2="410" stroke="#111111" stroke-opacity="0.16" stroke-width="1"/>
+          <line class="hero-vector-draw" x1="450" y1="285" x2="675" y2="405" stroke="#006b58" stroke-opacity="0.34" stroke-width="1.2"/>
 
           <!-- Dimension Nodes -->
           <circle cx="215" cy="155" r="5" fill="#111111" fill-opacity="0.28"/>
           <circle cx="685" cy="165" r="5" fill="#111111" fill-opacity="0.28"/>
           <circle cx="235" cy="410" r="5" fill="#111111" fill-opacity="0.28"/>
-          <circle cx="675" cy="405" r="6" fill="#006b58" fill-opacity="0.65"/>
+          <circle class="hero-core-pulse" cx="675" cy="405" r="6" fill="#006b58" fill-opacity="0.72"/>
 
           <!-- Center Fact Grain Node -->
           <rect x="424" y="259" width="52" height="52" rx="12" fill="#f5f5f5" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
-          <circle cx="450" cy="285" r="6" fill="#006b58"/>
+          <circle class="hero-core-pulse" cx="450" cy="285" r="6" fill="#006b58"/>
 
           <!-- Fine Axis Crosshairs -->
           <line x1="450" y1="25" x2="450" y2="545" stroke="#111111" stroke-opacity="0.06" stroke-width="1"/>
@@ -182,7 +183,7 @@
 
         <!-- Subtle Verified Context & Giant Foreground Headline -->
         <div class="absolute inset-x-6 md:inset-x-10 bottom-8 sm:bottom-12 pointer-events-auto space-y-4">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-black/10 pb-4 sm:pb-5">
+          <div class="hero-meta-reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-black/10 pb-4 sm:pb-5">
             <p class="text-sm sm:text-base text-[#5a5a5a] max-w-md leading-relaxed">
               M.Tech CSE from IIIT Naya Raipur. Turning fragmented healthcare biometrics, payroll ledgers, and operational schemas into decision-ready systems.
             </p>
@@ -196,9 +197,11 @@
             </div>
           </div>
 
-          <h1 class="hero-display">
-            Rishi Thakur
-          </h1>
+          <div class="overflow-hidden">
+            <h1 class="hero-display hero-display-reveal">
+              Rishi Thakur
+            </h1>
+          </div>
         </div>
       </div>
     </section>
@@ -234,8 +237,8 @@
                 <text x="85" y="266" fill="#111111" font-family="Inter, sans-serif" font-size="15" font-weight="500">State Treasury Payroll</text>
 
                 <!-- Flow Lines -->
-                <path d="M250 111 H330 V180 H380" stroke="#111111" stroke-opacity="0.3" stroke-width="1.5"/>
-                <path d="M250 249 H330 V180" stroke="#111111" stroke-opacity="0.3" stroke-width="1.5"/>
+                <path class="svg-flow-line" d="M250 111 H330 V180 H380" stroke="#111111" stroke-opacity="0.35" stroke-width="1.5"/>
+                <path class="svg-flow-line" d="M250 249 H330 V180" stroke="#111111" stroke-opacity="0.35" stroke-width="1.5"/>
 
                 <!-- Central Star Fact Node -->
                 <rect x="380" y="108" width="235" height="144" rx="10" fill="#111111"/>
@@ -245,8 +248,8 @@
                 <text x="402" y="218" fill="#a3a3a3" font-family="JetBrains Mono, monospace" font-size="12">• Date / Facility / Role Keys</text>
 
                 <!-- Output Arrow to Teal Executive Module -->
-                <path d="M615 180 H695" stroke="#006b58" stroke-width="2"/>
-                <circle cx="655" cy="180" r="4" fill="#006b58"/>
+                <path class="svg-flow-line" d="M615 180 H695" stroke="#006b58" stroke-width="2"/>
+                <circle class="svg-pulse-node" cx="655" cy="180" r="4" fill="#006b58"/>
 
                 <!-- Executive BI Output Node -->
                 <rect x="695" y="95" width="205" height="170" rx="10" fill="#006b58"/>
@@ -278,7 +281,7 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-x-6 gap-y-12">
 
           <!-- Card 1: E-Commerce Local ELT -->
-          <article class="work-card space-y-4 reveal-on-scroll">
+          <article class="work-card space-y-4 reveal-on-scroll reveal-delay-1">
             <button type="button" class="view-case-study-btn block w-full text-left work-visual-frame aspect-[4/3]" data-study="ecommerce_elt" aria-label="View E-Commerce Local ELT case study">
               <div class="work-visual-inner flex items-center justify-center p-6 bg-[#f5f5f5]">
                 <svg viewBox="0 0 360 270" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -310,16 +313,16 @@
           </article>
 
           <!-- Card 2: 5G mmWave Diffusion Thesis -->
-          <article class="work-card space-y-4 reveal-on-scroll">
+          <article class="work-card space-y-4 reveal-on-scroll reveal-delay-2">
             <button type="button" class="view-case-study-btn block w-full text-left work-visual-frame aspect-[4/3]" data-study="telco5g" aria-label="View 5G Handover Prediction case study">
               <div class="work-visual-inner flex items-center justify-center p-6 bg-[#f5f5f5]">
                 <svg viewBox="0 0 360 270" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <rect x="16" y="16" width="328" height="238" rx="8" fill="#ffffff" stroke="#111111" stroke-opacity="0.08"/>
                   <path d="M40 165 Q100 75 160 140 T280 95" stroke="#111111" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
-                  <path d="M40 165 Q110 105 170 155 T320 115" stroke="#006b58" stroke-width="2.2"/>
+                  <path class="svg-flow-line" d="M40 165 Q110 105 170 155 T320 115" stroke="#006b58" stroke-width="2.2"/>
                   <path d="M40 165 Q115 130 185 175 T320 155" stroke="#111111" stroke-opacity="0.45" stroke-width="1.5"/>
                   <line x1="215" y1="45" x2="215" y2="215" stroke="#006b58" stroke-dasharray="3 3"/>
-                  <circle cx="215" cy="148" r="5" fill="#006b58"/>
+                  <circle class="svg-pulse-node" cx="215" cy="148" r="5" fill="#006b58"/>
                   <text x="40" y="54" fill="#5a5a5a" font-family="JetBrains Mono, monospace" font-size="11">DDPM + GRU TRAJECTORY</text>
                   <text x="155" y="232" fill="#006b58" font-family="JetBrains Mono, monospace" font-size="11">Proactive Handover Window</text>
                 </svg>
@@ -341,7 +344,7 @@
           </article>
 
           <!-- Card 3: Hospital Medicine Inventory Matrix -->
-          <article class="work-card space-y-4 reveal-on-scroll">
+          <article class="work-card space-y-4 reveal-on-scroll reveal-delay-3">
             <button type="button" class="view-case-study-btn block w-full text-left work-visual-frame aspect-[4/3]" data-study="supply_chain" aria-label="View Hospital Medicine Inventory case study">
               <div class="work-visual-inner flex items-center justify-center p-6 bg-[#f5f5f5]">
                 <svg viewBox="0 0 360 270" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -637,7 +640,7 @@
             <button type="button" class="btn-primary view-resume-btn" data-resume="data_analyst">
               Preview ATS resumes →
             </button>
-            <a href="assets/Rishi_Thakur_Data_Analyst_Resume.pdf" download="Rishi_Thakur_Data_Analyst.pdf" class="btn-secondary">
+            <a href="assets/Rishi_Thakur_Data_Analyst_Resume.pdf" download="Rishi_Thakur_Data_Analyst_Resume.pdf" class="btn-secondary">
               Download PDF ↓
             </a>
           </div>
@@ -714,8 +717,8 @@
             </div>
 
             <div class="pt-4 border-t border-black/10 flex flex-wrap items-center justify-between gap-2 text-xs">
-              <span class="text-[#5a5a5a]">7 role-specific ATS tracks</span>
-              <button type="button" class="view-resume-btn font-medium text-[#006b58] underline underline-offset-4" data-resume="sql_developer">
+              <span class="text-[#5a5a5a]">8 role-specific ATS tracks</span>
+              <button type="button" class="view-resume-btn font-medium text-[#006b58] underline underline-offset-4" data-resume="data_engineer">
                 Inspect all tracks →
               </button>
             </div>
@@ -893,13 +896,14 @@
           <span class="text-[11px] font-mono-code uppercase tracking-wider text-[#006b58] font-medium">ATS Resume Studio</span>
           <h3 id="resumeModalTitle" class="card-title mt-0.5">Data Analyst — ATS Resume</h3>
         </div>
-        <a id="resumeModalPdfBtn" href="assets/Rishi_Thakur_Data_Analyst_Resume.pdf" download="Rishi_Thakur_Data_Analyst.pdf" class="btn-primary btn-accent self-start sm:self-auto text-xs">
+        <a id="resumeModalPdfBtn" href="assets/Rishi_Thakur_Data_Analyst_Resume.pdf" download="Rishi_Thakur_Data_Analyst_Resume.pdf" class="btn-primary btn-accent self-start sm:self-auto text-xs">
           Download PDF ↓
         </a>
       </div>
 
       <div class="flex flex-wrap items-center gap-1.5 py-3 border-b border-black/10">
         <button type="button" class="resume-tab-btn px-3 py-1 rounded-full text-xs font-medium bg-[#111111] text-white" data-resume-tab="data_analyst">Data Analyst</button>
+        <button type="button" class="resume-tab-btn px-3 py-1 rounded-full text-xs font-medium bg-[#f5f5f5] text-[#5a5a5a]" data-resume-tab="data_engineer">Data Engineer</button>
         <button type="button" class="resume-tab-btn px-3 py-1 rounded-full text-xs font-medium bg-[#f5f5f5] text-[#5a5a5a]" data-resume-tab="business_analyst">Business Analyst</button>
         <button type="button" class="resume-tab-btn px-3 py-1 rounded-full text-xs font-medium bg-[#f5f5f5] text-[#5a5a5a]" data-resume-tab="sql_developer">SQL Developer</button>
         <button type="button" class="resume-tab-btn px-3 py-1 rounded-full text-xs font-medium bg-[#f5f5f5] text-[#5a5a5a]" data-resume-tab="powerbi_developer">Power BI</button>

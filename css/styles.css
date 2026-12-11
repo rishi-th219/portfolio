@@ -225,6 +225,19 @@ i, .ph {
   border-bottom-color: var(--color-border);
 }
 
+.scroll-progress-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--color-accent);
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+  z-index: 60;
+}
+
 .nav-link {
   font-size: 0.875rem;
   font-weight: 400;
@@ -353,6 +366,66 @@ a:focus-visible {
   pointer-events: none;
   -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent 96%);
   mask-image: linear-gradient(180deg, #000 60%, transparent 96%);
+  will-change: transform;
+}
+
+.hero-orbit-ring {
+  transform-origin: 450px 285px;
+  animation: heroOrbit 42s linear infinite;
+}
+
+.hero-orbit-ring-reverse {
+  transform-origin: 450px 285px;
+  animation: heroOrbitReverse 28s linear infinite;
+}
+
+.hero-vector-draw {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: vectorDraw 1.25s var(--ease-editorial) 0.15s forwards;
+}
+
+.hero-core-pulse {
+  transform-origin: 450px 285px;
+  animation: coreBreathe 3.8s ease-in-out infinite;
+}
+
+.hero-display-reveal {
+  transform: translateY(105%);
+  opacity: 0;
+  animation: headlineRise 0.95s var(--ease-editorial) 0.12s forwards;
+}
+
+.hero-meta-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: heroPillReveal 0.85s var(--ease-editorial) 0.35s forwards;
+}
+
+@keyframes heroOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes heroOrbitReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes vectorDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes coreBreathe {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.25); opacity: 1; }
+}
+
+@keyframes headlineRise {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 
 .hero-pill {
@@ -365,7 +438,6 @@ a:focus-visible {
   gap: 0.5rem;
   opacity: 0;
   transform: translateY(8px);
-  animation: heroPillReveal 0.85s var(--ease-editorial) forwards;
 }
 
 @media (min-width: 768px) {
@@ -389,15 +461,29 @@ a:focus-visible {
   }
 }
 
-.hero-pill-1 { animation-delay: 0.35s; }
-.hero-pill-2 { animation-delay: 0.52s; }
-.hero-pill-3 { animation-delay: 0.68s; }
+.hero-pill-1 {
+  animation: heroPillReveal 0.85s var(--ease-editorial) 0.38s forwards,
+             heroPillFloat 6.5s ease-in-out 1.3s infinite;
+}
+.hero-pill-2 {
+  animation: heroPillReveal 0.85s var(--ease-editorial) 0.54s forwards,
+             heroPillFloat 7.2s ease-in-out 1.5s infinite;
+}
+.hero-pill-3 {
+  animation: heroPillReveal 0.85s var(--ease-editorial) 0.7s forwards,
+             heroPillFloat 5.8s ease-in-out 1.7s infinite;
+}
 
 @keyframes heroPillReveal {
   to {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+@keyframes heroPillFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
 }
 
 /* ==========================================================================
@@ -419,6 +505,31 @@ a:focus-visible {
 
 .work-card:hover .work-visual-inner {
   transform: scale(1.035);
+}
+
+/* Subtle interactive SVG motion inside Selected Work visual plates */
+.svg-flow-line {
+  stroke-dasharray: 6 6;
+  animation: svgFlowDash 18s linear infinite;
+}
+
+.work-card:hover .svg-flow-line {
+  animation-duration: 5s;
+}
+
+.work-card:hover .svg-pulse-node {
+  animation: svgNodePulse 1.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes svgFlowDash {
+  to { stroke-dashoffset: -120; }
+}
+
+@keyframes svgNodePulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.45); opacity: 1; }
 }
 
 /* ==========================================================================
@@ -555,6 +666,8 @@ a:focus-visible {
   flex-direction: column;
   justify-content: space-between;
   box-shadow: 0 -6px 24px -10px rgba(17, 17, 17, 0.06);
+  transform-origin: center top;
+  will-change: transform, opacity;
 }
 
 @media (min-width: 768px) {
@@ -675,8 +788,8 @@ a:focus-visible {
    ========================================================================== */
 .reveal-on-scroll {
   opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.7s var(--ease-editorial), transform 0.7s var(--ease-editorial);
+  transform: translateY(24px);
+  transition: opacity 0.75s var(--ease-editorial), transform 0.75s var(--ease-editorial);
 }
 
 .reveal-on-scroll.is-revealed {
@@ -684,11 +797,30 @@ a:focus-visible {
   transform: translateY(0);
 }
 
+.reveal-delay-1 { transition-delay: 80ms; }
+.reveal-delay-2 { transition-delay: 160ms; }
+.reveal-delay-3 { transition-delay: 240ms; }
+
 .modal-backdrop {
   background: rgba(17, 17, 17, 0.72);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   overscroll-behavior: contain;
+}
+
+.modal-backdrop.flex .modal-dialog-scroll {
+  animation: modalEnter 0.35s var(--ease-editorial) forwards;
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 .modal-dialog-scroll {
@@ -737,9 +869,13 @@ a:focus-visible {
     scroll-behavior: auto !important;
   }
   .hero-pill,
+  .hero-display-reveal,
+  .hero-meta-reveal,
+  .hero-vector-draw,
   .reveal-on-scroll {
     opacity: 1 !important;
     transform: none !important;
+    stroke-dashoffset: 0 !important;
   }
   .custom-cursor {
     display: none !important;

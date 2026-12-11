@@ -170,337 +170,541 @@ const resumesData = {
     "track": "TRACK 01",
     "badge": "PRIMARY FOCUS",
     "role": "Data Analyst",
-    "title": "Data Analyst | Business Intelligence & Analytics Engineering",
-    "summary": "Results-oriented Data Analyst experienced in developing automated data pipelines, dimensional data models, Advanced Excel analytical workbooks, and enterprise Power BI dashboards from end to end. Proven background resolving multi-source data discrepancies across state-scale public healthcare databases, authoring SQL/ETL identity-resolution workflows, and translating complex operational KPIs into high-impact analytical tools that drive executive decision-making. Backed by M.Tech (CSE), GATE (CS) qualification, and advanced proficiency in SQL, Power BI, Advanced Excel (Power Query, Pivot Tables, Scenario Modeling), and Python.",
+    "title": "Data Analyst",
+    "summary": "Data Analyst (M.Tech CSE, GATE CS) experienced in automated SQL/ETL pipelines, Kimball dimensional models, and Power BI dashboards. Demonstrated history resolving public healthcare database discrepancies and translating KPIs into analytics using Python, SQL, Excel, dbt, and AI tools.",
     "skills": [
-      "<strong>Advanced Excel & BI: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Dynamic Arrays, Complex Nested Formulas, Pivot Tables, Power Pivot, Data Modeling, Power Query / M ETL, What-If Scenario Analysis, VBA / Macros, Executive KPI Dashboards, Conditional Formatting), Microsoft Power BI, DAX (Measures, Time Intelligence), Oracle Analytics Cloud (OAC), KPI Scorecards",
-      "<strong>Databases & Querying: </strong>Advanced SQL (T-SQL, MySQL, MariaDB, OracleDB) \u2014 Complex Multi-Table Joins, CTEs, Window Functions (ROW_NUMBER, RANK, LEAD/LAG), Subqueries, Aggregations, Relational Database Design, Query Execution Plan Tuning",
-      "<strong>Data Modeling & ETL: </strong>Dimensional Modeling (Kimball Star Schema), Multi-Source ETL Pipelines, Identity Resolution Algorithms, Heterogeneous Schema Reconciliation, Data Validation & Cleansing, Data Integrity Controls",
-      "<strong>Analytics & Programming: </strong>Python (Pandas, NumPy, Scikit-learn), Inventory Analysis (ABC/VED/SDE), Metric & Dimension Definition, Root Cause Analysis, Trend & Variance Analysis, UAT Protocols, Technical Documentation",
-      "<strong>Systems & Troubleshooting: </strong>Fedora Linux (daily driver, shell scripting, CLI automation), Windows 11 (enterprise OS troubleshooting, diagnostics, PowerShell), Git & GitHub"
+      "<strong>Analytics & Programming: </strong>Python (Pandas, NumPy, Scikit-learn), Exploratory Data Analysis (EDA), Statistical Modeling, Hypothesis Testing, Outlier Detection",
+      "<strong>Databases & Advanced SQL: </strong>Advanced SQL (MySQL, MariaDB, PostgreSQL, MSSQL, OracleDB) — Joins, CTEs, Window Functions, Indexing, Query Tuning, Views",
+      "<strong>BI, ETL & AI Tooling: </strong>Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, XLOOKUP), Kimball Star Schema, dbt, Google Antigravity, Claude Code",
+      "<strong>Stakeholder Communication: </strong>Executive KPI Presentations, Visual Data Storytelling, Requirements Elicitation, Cross-Functional Alignment, Technical Documentation"
     ],
-    "exp_role": "Data Analyst & BI Developer Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
-    "exp_bullets": [
-      "<strong>Statewide BI Dashboard Architecture: </strong>Architected an executive statewide Power BI attendance dashboard across statewide public health facilities, structuring hierarchical top-down drill-downs (District \u2192 Facility \u2192 Designation \u2192 Employee) with custom DAX measures tracking avg. work hours, attendance %, and missed logins.",
-      "<strong>Advanced Excel Auditing & Operational Analysis: </strong>Developed multi-tab analytical Excel workbooks powered by Power Query, dynamic arrays (XLOOKUP, INDEX/MATCH), and Power Pivot data models to cross-validate district-level biometric logs with Treasury payroll files, enabling rapid ad-hoc scenario modeling and executive exception tracking.",
-      "<strong>Automated SQL/ETL Identity Resolution: </strong>Engineered an automated SQL/ETL pipeline mapping AEBAS biometric attendance IDs to State Treasury payroll records, closing a critical cross-departmental tracking gap and categorizing bonded doctors into actionable compliance tiers.",
-      "<strong>Cross-Department Schema Reconciliation: </strong>Integrated multi-source data across MariaDB, State Treasury, and National NextGen e-Hospital OPD systems, collaborating with NIC engineers to reconcile heterogeneous modular schemas into a unified reporting layer.",
-      "<strong>Supply Chain & Inventory Analytics: </strong>Conducted ABC, VED, and SDE inventory categorization analysis on essential drug catalogs in OracleDB, deploying interactive dashboards to Oracle Analytics Cloud (OAC) to guide procurement decisions across clinical departments."
-    ],
-    "projects": [
+    "experiences": [
       {
-        "name": "Proactive 5G Handover Prediction (Diffusion Models)",
-        "tools": "Python, PyTorch, GRU, DDPM, Scikit-learn",
-        "tag": "M.Tech Thesis \u2014 Predictive Analytics",
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
         "bullets": [
-          "Developed a GRU-conditioned diffusion model (DDPM/DDIM) to forecast radio signal degradation from multivariate spatiotemporal telemetry; addressed severe class imbalance via <strong>SMOTE + Tomek Links</strong> and attained a <strong>high-precision F1-score</strong> on failure classification."
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
         ]
       },
       {
-        "name": "AI vs. Human Text Classification Pipeline",
-        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers",
-        "tag": "Applied Machine Learning & NLP",
+        "title": "Data Analyst / BI Developer Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
         "bullets": [
-          "Designed and benchmarked dual NLP pipelines (BERT + XGBoost and hybrid Bi-LSTM/CNN/Transformer architecture) on large corpora, optimizing decision boundaries to achieve <strong>high-precision</strong> and <strong>high-recall</strong> benchmarks."
+          "Delivered workforce visibility across 33 districts via a <strong>6-page Power BI dashboard</strong> (4-tier drill-downs) by authoring DAX KPI measures over MariaDB.",
+          "Eliminated payroll tracking gaps, achieving <strong>100% data fidelity</strong>, by building SQL/ETL pipelines mapping AEBAS biometric IDs to State Treasury codes.",
+          "Enabled administrative recovery of bonded doctors via a <strong>3-tier defaulter risk model</strong> by writing multi-table SQL joins and DAX rules.",
+          "Unified reporting across 5 sub-departments, clearing duplicate designations, by running EDA and reconciling MariaDB, Treasury, and e-Hospital schemas."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Production E-Commerce Data Warehouse & ELT Stack",
+        "tools": "SQL (MSSQL, PostgreSQL), dbt Core, Apache Airflow, Metabase, Docker, Python",
+        "tag": "Kimball Dimensional Modeling & BI Analytics",
+        "bullets": [
+          "Guaranteed revenue attribution across cohorts with <strong>100% dimensional integrity</strong> by modeling Kimball Star Schemas with SCD Type 2 joins.",
+          "Validated warehouse KPI accuracy, passing <strong>213 automated dbt tests</strong>, by orchestrating Airflow checks and building Metabase LTV dashboards."
+        ]
+      },
+      {
+        "name": "Proactive 5G Handover Prediction (Diffusion Models)",
+        "tools": "Python, PyTorch, GRU, DDPM/DDIM, Random Forest, SMOTE + Tomek Links",
+        "tag": "M.Tech Thesis — Predictive Telemetry Analytics",
+        "bullets": [
+          "Forecasted 5G signal drops, overcoming a <strong>98%/2% class imbalance</strong>, by pairing a PyTorch GRU diffusion model with SMOTE + Tomek Links.",
+          "Prevented connection dropouts, reaching a <strong>97.64% F1-score</strong>, by training a Random Forest policy across 50 simulated signal trajectories."
         ]
       }
     ],
     "certs": [
-      "<strong>Microsoft Power BI Desktop for Business Intelligence (Udemy)</strong>  |  <strong>Qualified GATE (CS), 2024</strong>",
-      "<strong>SQL for Beginners & Database Design (Udemy)</strong>  |  <strong>IELTS Academic: 7.5 Band Score</strong>",
-      "<strong>Python for Data Science, AI & Development (Coursera)</strong>  |  <strong>Machine Learning (NPTEL)</strong>"
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "Microsoft Power BI Desktop (Udemy) | SQL & Database Design (Udemy)",
+      "Python for Data Science & AI (Coursera) | Celonis Process Mining Foundations (Credly)"
     ],
     "pdf": "assets/Rishi_Thakur_Data_Analyst_Resume.pdf",
     "docx": "assets/Rishi_Thakur_Data_Analyst_Resume.pdf",
     "md": "llms.txt"
   },
-  "business_analyst": {
+  "data_engineer": {
     "track": "TRACK 02",
-    "badge": "STRATEGIC & OPS",
-    "role": "Business Analyst",
-    "title": "Business Analyst | SQL Developer & Analytics Engineering",
-    "summary": "Business Analyst and SQL Developer with expertise in business problem decomposition, advanced relational database querying, Advanced Excel scenario modeling, and executive leadership alignment. Proven track record partnering directly with the Department Secretary to deconstruct complex statewide operational bottlenecks into structured, data-driven initiatives across statewide public health facilities. Experienced in authoring advanced SQL workflows (CTEs, window functions, schema reconciliation), building dynamic financial/operational models in Excel, and deploying interactive Power BI dashboards that drive data-backed policy decisions.",
+    "badge": "CLOUD & PIPELINES",
+    "role": "Data Engineer",
+    "title": "Data Engineer",
+    "summary": "Data Engineer (M.Tech CSE, GATE CS) experienced in building ELT pipelines, dimensional data warehouses, and SQL reconciliation workflows. Proficient in dbt Core, Apache Airflow orchestration, Kimball Star Schema modeling, and query tuning across PostgreSQL, MSSQL, MariaDB, and OracleDB.",
     "skills": [
-      "<strong>Business & Strategy Analytics: </strong>Business Problem Decomposition, Risk & Defaulter Segmentation, Root Cause Analysis, Hypothesis Testing, Metric & KPI Definition, Operational Strategy, Impact Measurement, Executive Decision Support",
-      "<strong>Advanced Excel & Financial Modeling: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Dynamic Arrays, Complex Nested Formulas, Pivot Tables, Power Pivot, Power Query ETL, What-If Scenario Analysis, Sensitivity Matrices, Financial Modeling, VBA & Macros), Executive Dashboards",
-      "<strong>Databases & Querying: </strong>Advanced SQL (Complex Multi-Table Joins, CTEs, Window Functions, Subqueries, Aggregations), MySQL, MariaDB, OracleDB, T-SQL, Query Optimization, Relational Database Design",
-      "<strong>Data Modeling & BI: </strong>Schema Reconciliation across Heterogeneous Sources, Identity Resolution, Multi-Source ETL Pipelines, Dimensional Modeling (Star Schema), Microsoft Power BI (DAX, Drill-downs), Oracle Analytics Cloud (OAC), UAT Protocols"
+      "<strong>Data Warehousing & Modeling: </strong>Kimball Star Schema, Dimensional Modeling, SCD Type 2, Fact & Dimension Design, Surrogate Keys, 3NF Normalization",
+      "<strong>Pipelines & Orchestration: </strong>Automated ETL/ELT Pipelines, dbt Core, Apache Airflow (DAGs), Multi-Source Ingestion, Data Quality Testing, Schema Reconciliation",
+      "<strong>Databases & Advanced SQL: </strong>Advanced SQL (PostgreSQL, MSSQL, MySQL, MariaDB, OracleDB) — Joins, CTEs, Window Functions, B-Tree Indexing, Views, Query Tuning",
+      "<strong>Engineering & AI Tooling: </strong>Python (Pandas, SQLAlchemy), Docker, Linux (Bash, Fedora), Git/GitHub, Google Antigravity, Claude Code (AI-Assisted Pipeline Engineering)"
     ],
-    "exp_role": "Business Analyst & SQL Developer Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
-    "exp_bullets": [
-      "<strong>Problem Decomposition & Leadership Alignment: </strong>Partnered directly with the Department Secretary to deconstruct complex statewide attendance and doctor service bond compliance issues across statewide public health facilities into progressive, data-driven initiatives with defined metrics.",
-      "<strong>Risk & Defaulter Segmentation: </strong>Uncovered systemic compliance gaps by conceptualizing a multi-tier compliance risk model for bonded personnel (Non-Joiners, Formal-Only Registrants, and Attendance Defaulters), mapping State Treasury payroll data to track financial leakage.",
-      "<strong>Operational Financial Modeling & Excel Analytics: </strong>Built executive scenario modeling workbooks in Advanced Excel combining Power Query ETL and dynamic sensitivity matrices to evaluate payroll discrepancies and bonded doctor compliance rates across statewide public health facilities.",
-      "<strong>Advanced SQL Querying & Identity Resolution: </strong>Authored complex SQL pipelines (multi-way joins, CTEs, window functions) bridging AEBAS biometric attendance IDs with State Treasury payroll records, resolving name and designation discrepancies for bonded doctors.",
-      "<strong>Executive Dashboards & Decision Support: </strong>Architected an executive Power BI dashboard with top-down drill-downs (District \u2192 Facility \u2192 Designation \u2192 Individual) tracking core KPIs, enabling leadership to enforce data-backed policy actions across statewide clinical departments."
-    ],
-    "projects": [
+    "experiences": [
       {
-        "name": "Proactive Risk Prediction & AI Decision Engine",
-        "tools": "Python, PyTorch, Scikit-learn",
-        "tag": "Predictive Risk Analytics",
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
         "bullets": [
-          "Engineered an automated proactive decision framework replacing reactive delay-based protocols to predict high-impact system failures before occurrence using multivariate temporal telemetry, attaining a <strong>high-precision F1-score</strong> and handling severe class imbalance via <strong>SMOTE + Tomek Links</strong>."
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
         ]
       },
       {
-        "name": "Anomalous Content & Text Classification System",
-        "tools": "Python, BERT, XGBoost",
-        "tag": "Applied Analytics",
+        "title": "Data Engineering & BI Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
         "bullets": [
-          "Built and benchmarked dual classification pipelines (BERT + XGBoost and Deep Hybrid Neural Networks) to isolate synthetic and anomalous patterns across large corpora, optimizing decision thresholds to achieve <strong>high precision and recall</strong>."
+          "Eliminated payroll leakage across <strong>33 districts</strong> with <strong>100% data fidelity</strong> by building SQL/ETL pipelines mapping AEBAS IDs to Treasury codes.",
+          "Unified reporting across <strong>5 sub-departments</strong> by designing a centralized Kimball Star Schema mart reconciling MariaDB, Treasury, and e-Hospital schemas.",
+          "Automated compliance auditing for bonded officers into a <strong>3-tier risk model</strong> by writing multi-table SQL transformations and validation rules.",
+          "Eliminated full-table scan bottlenecks on attendance logs by adding targeted B-Tree indexes and refactoring nested subqueries."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Production E-Commerce Data Warehouse & ELT Stack",
+        "tools": "SQL (MSSQL 2025, PostgreSQL 16), dbt Core, Apache Airflow, Docker, Metabase, Python",
+        "tag": "Containerized Dual-Warehouse & Automated dbt Pipeline",
+        "bullets": [
+          "Guaranteed revenue attribution with <strong>100% dimensional integrity</strong> by building a dual-warehouse Kimball Star Schema with SCD Type 2 joins and surrogate keys.",
+          "Enforced ELT data reliability, verified by <strong>213 automated dbt tests</strong>, by orchestrating Airflow DAGs for schema, uniqueness, and integrity checks."
+        ]
+      },
+      {
+        "name": "High-Throughput Telemetry Pipeline & 5G Forecasting",
+        "tools": "Python, PyTorch, SQL, Scikit-learn, Random Forest, SMOTE + Tomek Links",
+        "tag": "M.Tech Thesis — Spatio-Temporal Data Pipeline & Modeling",
+        "bullets": [
+          "Balanced signal-drop events in telemetry, resolving a <strong>98%/2% class imbalance</strong>, by engineering Python pipelines with SMOTE + Tomek Links.",
+          "Prevented radio link failures, achieving a <strong>97.64% F1-score</strong>, by evaluating 50 diffusion trajectories through a two-stage Random Forest policy."
         ]
       }
     ],
     "certs": [
-      "<strong>SQL for Beginners & Database Design (Udemy)</strong>  |  <strong>Microsoft Power BI Desktop for Business Intelligence (Udemy)</strong>",
-      "<strong>Python for Data Science, AI & Development (Coursera)</strong>  |  <strong>Qualified GATE (CS), 2024</strong>  |  <strong>IELTS Academic: 7.5 Band Score</strong>"
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "SQL & Database Design (Udemy) | Python for Data Science & AI (Coursera)",
+      "Microsoft Power BI (Udemy) | Celonis Process Mining Foundations (Credly)"
+    ],
+    "pdf": "assets/Rishi_Thakur_Data_Engineer_Resume.pdf",
+    "docx": "assets/Rishi_Thakur_Data_Engineer_Resume.pdf",
+    "md": "llms.txt"
+  },
+  "business_analyst": {
+    "track": "TRACK 03",
+    "badge": "STRATEGIC & OPS",
+    "role": "Business Analyst",
+    "title": "Business Analyst | BUSINESS ANALYST | SQL & BI",
+    "summary": "Business Analyst and SQL Developer (M.Tech CSE, GATE CS) skilled in problem decomposition, relational querying, and stakeholder alignment. Partnered with Department Leadership to convert healthcare bottlenecks into 3 analytical initiatives across 33 districts using SQL, Power BI, and risk modeling.",
+    "skills": [
+      "<strong>Business & Strategy: </strong>Problem Decomposition, Defaulter Risk Modeling, Process Mining (Celonis), Root Cause Analysis, KPI Definition, SOP Authoring",
+      "<strong>Databases & Advanced SQL: </strong>Advanced SQL (Multi-Table Joins, CTEs, Window Functions, Subqueries), MySQL, MariaDB, OracleDB, Query Tuning, Schema Design",
+      "<strong>BI, Modeling & AI Tools: </strong>Microsoft Power BI (DAX, Power Query), Advanced Excel (Pivot Tables, What-If), Star Schema, Google Antigravity, Claude Code",
+      "<strong>Stakeholder Alignment: </strong>Executive Leadership Briefings, Requirements Elicitation, Cross-Functional Coordination, Workshop Facilitation, Technical Writing"
+    ],
+    "experiences": [
+      {
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
+        "bullets": [
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+        ]
+      },
+      {
+        "title": "Business Analyst & SQL Developer Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
+        "bullets": [
+          "Structured statewide workforce compliance across 33 districts into <strong>3 phased initiatives</strong> by partnering directly with the Department Secretary.",
+          "Identified financial leakage among bonded officers via a <strong>3-tier defaulter risk model</strong> by mapping Treasury payroll records against facility rosters.",
+          "Eliminated attendance discrepancies with <strong>100% data fidelity</strong> by writing SQL reconciliation pipelines (joins, CTEs, window functions).",
+          "Unified reporting across 5 sub-departments and built a <strong>6-page Power BI suite</strong> (4-tier drill-downs) by reconciling e-Hospital schemas with NIC."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Proactive 5G Network Risk & Failure Prevention",
+        "tools": "Python, PyTorch, Random Forest, SMOTE + Tomek Links, Scikit-learn",
+        "tag": "M.Tech Thesis — Predictive Risk Analytics",
+        "bullets": [
+          "Quantified network degradation risk before SLA breaches, resolving a <strong>98%/2% class imbalance</strong>, by pairing a GRU diffusion model with SMOTE + Tomek Links.",
+          "Prevented critical connection failures, attaining a <strong>97.64% F1-score</strong>, by designing an explainable two-stage Random Forest trigger across 50 forecast trajectories."
+        ]
+      },
+      {
+        "name": "AI vs. Human Text Authenticity Audit Pipeline",
+        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, Scikit-learn",
+        "tag": "Applied NLP & Automated Verification",
+        "bullets": [
+          "Automated large-scale document verification across 10,000+ samples at <strong>&lt;15ms latency</strong> per sample by benchmarking BERT + XGBoost against hybrid deep networks.",
+          "Minimized false audit flags, achieving <strong>99% Precision</strong> and <strong>98% Recall</strong>, by tuning classification thresholds, NFKD normalization, and early stopping."
+        ]
+      }
+    ],
+    "certs": [
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "Celonis Process Mining Foundations (Credly) | SQL & Database Design (Udemy)",
+      "Microsoft Power BI (Udemy) | Python for Data Science & AI (Coursera)"
     ],
     "pdf": "assets/Rishi_Thakur_Business_Analyst_Resume.pdf",
     "docx": "assets/Rishi_Thakur_Business_Analyst_Resume.pdf",
     "md": "llms.txt"
   },
   "sql_developer": {
-    "track": "TRACK 03",
+    "track": "TRACK 04",
     "badge": "DATABASE ENGINEERING",
     "role": "SQL Developer",
-    "title": "SQL Developer | Database Engineering & Analytics",
-    "summary": "High-performing SQL Developer and Database Specialist experienced in relational database design, complex analytical querying, and enterprise data reconciliation across state-scale architectures. Proven background engineering high-throughput SQL pipelines (multi-table joins, recursive CTEs, window functions, execution plan optimization) across MariaDB, OracleDB, and MySQL for statewide healthcare facilities at CHiPS. Skilled in dimensional Star Schema architecture, multi-source ETL identity resolution, and Advanced Excel data auditing to deliver verified, high-integrity analytical data layers.",
+    "title": "SQL Developer",
+    "summary": "SQL Developer and Database Specialist (M.Tech CSE, GATE CS) experienced in relational schema design, query tuning, and multi-source reconciliation. Proven ability authoring CTEs, window functions, B-Tree indexes, and Kimball Star Schemas across MariaDB, OracleDB, PostgreSQL, and MSSQL.",
     "skills": [
-      "<strong>Databases & Querying: </strong>Advanced SQL (T-SQL, MySQL, MariaDB, OracleDB, PostgreSQL) \u2014 Complex Multi-Table Joins, Recursive CTEs, Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LEAD/LAG), Subqueries, Aggregations, Execution Plan Tuning, Indexing Strategies, Stored Procedures & Triggers",
-      "<strong>Data Modeling & ETL: </strong>Dimensional Modeling (Kimball Star Schema, Fact & Dimension Tables, SCD Types), Multi-Source ETL Pipelines, Identity Resolution Algorithms, Heterogeneous Schema Reconciliation, Data Integrity Controls, Data Cleansing",
-      "<strong>Advanced Excel & BI: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Dynamic Arrays, Nested Logic, Pivot Tables, Power Pivot Data Modeling, Power Query M-code, Scenario Modeling, VBA & Macros), Microsoft Power BI (DAX Measures, Time Intelligence), Oracle Analytics Cloud (OAC)",
-      "<strong>Programming & Quality: </strong>Python (Pandas, NumPy, Scikit-learn), Automated Data Validation Pipelines, UAT Testing Protocols, Relational Schema DDL/DML Design, Git, Technical Documentation & Audit Trails"
+      "<strong>Database Engines & Design: </strong>MySQL, MariaDB, OracleDB, PostgreSQL, MSSQL (T-SQL), Relational Modeling, Normalization (1NF–3NF, BCNF), B-Tree Indexing",
+      "<strong>Advanced SQL & Tuning: </strong>Multi-Table Joins, CTEs, Window Functions (ROW_NUMBER, DENSE_RANK, LEAD/LAG), Subqueries, Views, Execution Plan Tuning",
+      "<strong>Warehousing, ETL & AI Tools: </strong>Kimball Star Schema, SCD Type 2, dbt Core, Apache Airflow, Python (SQLAlchemy), Google Antigravity, Claude Code",
+      "<strong>Engineering Collaboration: </strong>Technical Documentation, Cross-Functional Schema Alignment, Requirements Gathering, Automated Testing, Sprint Demos"
     ],
-    "exp_role": "SQL Developer & Data Analyst Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
-    "exp_bullets": [
-      "<strong>Automated SQL/ETL Identity Resolution: </strong>Engineered an automated SQL/ETL pipeline utilizing complex multi-table CTEs, string normalization, and window functions to bridge disparate AEBAS biometric attendance IDs with State Treasury payroll records, resolving cross-departmental tracking gaps and categorizing doctors into compliance tiers.",
-      "<strong>Heterogeneous Schema Reconciliation: </strong>Collaborated directly with National Informatics Centre (NIC) database engineers to reconcile disparate relational schemas across MariaDB attendance engines, State Treasury databases, and National NextGen e-Hospital OPD systems into a unified dimensional data mart.",
-      "<strong>Dimensional Modeling & Performance Tuning: </strong>Designed and maintained performant Kimball Star Schema fact and dimension tables; optimized long-running analytical queries through indexed staging views and CTE refactoring, reducing data extraction latencies for executive BI reporting.",
-      "<strong>Supply Chain & Inventory SQL Workflows: </strong>Authored advanced Oracle SQL queries aggregating multi-year batch consumption, lead times, safety stocks, and reorder triggers on essential drug catalogs in OracleDB; performed multi-dimensional ABC, VED, and SDE matrix classification deployed across statewide clinical departments.",
-      "<strong>Advanced Excel Data Auditing & Validation: </strong>Built automated Excel auditing workbooks leveraging Power Query, dynamic array formulas, and Pivot Tables to cross-verify SQL database extracts against field submissions, ensuring 100% data fidelity for executive review by the Department Secretary."
-    ],
-    "projects": [
+    "experiences": [
       {
-        "name": "Proactive Risk Prediction & Decision Engine",
-        "tools": "Python, PyTorch, Scikit-learn",
-        "tag": "M.Tech Thesis \u2014 Predictive ML",
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
         "bullets": [
-          "Engineered an automated proactive decision framework replacing reactive delay-based protocols using multivariate temporal telemetry; handled severe class imbalance via <strong>SMOTE + Tomek Links</strong> and attained a <strong>high-precision F1-score</strong> on failure classification."
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
         ]
       },
       {
-        "name": "Anomalous Content & Text Classification System",
-        "tools": "Python, BERT, XGBoost, Transformers",
-        "tag": "Applied Machine Learning & NLP",
+        "title": "SQL Developer & Data Analyst Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
         "bullets": [
-          "Built and benchmarked dual classification pipelines (BERT + XGBoost and Deep Hybrid Neural Networks) to isolate synthetic and anomalous patterns across large corpora, optimizing decision thresholds to achieve <strong>high precision and recall</strong>."
+          "Standardized AEBAS biometric logs across 33 districts, clearing invalid punch records, by writing MariaDB SQL scripts with CTEs and window functions.",
+          "Eliminated employee identity mismatches across payroll systems, maintaining <strong>100% data fidelity</strong>, by building SQL pipelines joining IDs to Treasury codes.",
+          "Consolidated attendance, bond registries, and OPD logs across 5 sub-departments into a <strong>Kimball Star Schema</strong> mart across MariaDB and e-Hospital.",
+          "Eliminated full-table scan bottlenecks on attendance queries by adding targeted B-Tree indexes and refactoring nested subqueries into staging tables."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Production E-Commerce Data Warehouse & ELT Stack",
+        "tools": "SQL (MSSQL 2025, PostgreSQL 16), dbt Core, Apache Airflow, Docker, Python",
+        "tag": "Dual-Warehouse SQL Architecture & dbt",
+        "bullets": [
+          "Guaranteed historical revenue accuracy across transactional marts with <strong>100% dimensional integrity</strong> by coding SCD Type 2 point-in-time SQL joins and surrogate keys.",
+          "Prevented schema and referential regressions across ELT deployments, passing <strong>213 automated dbt tests</strong>, by orchestrating Airflow SQL test suites."
+        ]
+      },
+      {
+        "name": "High-Volume Telemetry Pipeline & 5G Forecasting",
+        "tools": "Python, SQL, PyTorch, Random Forest, SMOTE + Tomek Links",
+        "tag": "M.Tech Thesis — Telemetry Data Engineering",
+        "bullets": [
+          "Prepared clean spatio-temporal telemetry datasets, resolving a <strong>98%/2% class imbalance</strong>, by building automated extraction pipelines with SMOTE + Tomek Links.",
+          "Prevented simulated radio link failures, achieving a <strong>97.64% F1-score</strong>, by evaluating 50 trajectory simulations against physical thresholds via Random Forest."
         ]
       }
     ],
     "certs": [
-      "<strong>SQL for Beginners & Database Design (Udemy)</strong>  |  <strong>Qualified GATE (CS), 2024</strong>",
-      "<strong>Microsoft Power BI Desktop for Business Intelligence (Udemy)</strong>  |  <strong>IELTS Academic: 7.5 Band Score</strong>",
-      "<strong>Python for Data Science, AI & Development (Coursera)</strong>  |  <strong>Machine Learning (NPTEL)</strong>"
+      "<strong>SQL & Database Design</strong> (Udemy) | <strong>GATE CS 2024</strong> Qualified",
+      "Microsoft Power BI (Udemy) | Celonis Process Mining Foundations (Credly)",
+      "Python for Data Science & AI (Coursera) | IELTS Academic: 7.5 (CEFR C1)"
     ],
     "pdf": "assets/Rishi_Thakur_SQL_Developer_Resume.pdf",
     "docx": "assets/Rishi_Thakur_SQL_Developer_Resume.pdf",
     "md": "llms.txt"
   },
   "powerbi_developer": {
-    "track": "TRACK 04",
+    "track": "TRACK 05",
     "badge": "BI ARCHITECTURE",
     "role": "Power BI Developer",
-    "title": "Data Analyst | Power BI Developer & Business Intelligence",
-    "summary": "Results-oriented Data Analyst and Power BI Developer experienced in designing end-to-end business intelligence solutions, dimensional data models, Advanced Excel analytical workbooks, and automated SQL/ETL pipelines. Proven track record architecting enterprise-scale interactive Power BI dashboards across statewide public health facilities, establishing multi-level DAX-powered drill-down hierarchies, and reconciling multi-source datasets across MariaDB, State Treasury, and OracleDB. Skilled in conducting inventory analytics (ABC/VED/SDE), developing complex DAX measures, and delivering actionable visual insights.",
+    "title": "Power BI Developer | POWER BI DATA ANALYST",
+    "summary": "Power BI Developer and Data Analyst (M.Tech CSE, GATE CS) experienced in enterprise BI suites, dimensional star schemas, and SQL/ETL workflows. Proven history deploying Power BI dashboards across 33 districts, writing DAX measures, and reconciling MariaDB and OracleDB datasets.",
     "skills": [
-      "<strong>BI & Data Visualization: </strong>Microsoft Power BI, DAX (Calculated Columns, Measures, Time Intelligence, Compliance Ratios), Power Query (M Language ETL), Oracle Analytics Cloud (OAC), Dynamic KPI Scorecards, Row-Level Security, Interactive Drill-Throughs",
-      "<strong>Advanced Excel & Modeling: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Dynamic Arrays, Nested Logic, Pivot Tables, Power Pivot Data Modeling, Scenario Modeling, VBA/Macros), Executive Reporting",
-      "<strong>Databases & Querying: </strong>Advanced SQL (Complex Multi-Table Joins, CTEs, Window Functions, Subqueries, Aggregations), MySQL, MariaDB, OracleDB, T-SQL, Query Optimization, Relational Database Design",
-      "<strong>Data Modeling & Analytics: </strong>Dimensional Modeling (Kimball Star Schema), Schema Reconciliation across Heterogeneous Sources, Identity Resolution, Multi-Source ETL Pipelines, Inventory Analysis (ABC/VED/SDE), Data Integrity Controls, UAT Protocols"
+      "<strong>BI & DAX Engineering: </strong>Microsoft Power BI (Desktop & Service), DAX (CALCULATE, Time Intelligence, Iterators), Power Query M, Drill-Through, KPI Cards, RLS",
+      "<strong>Data Modeling & ETL: </strong>Kimball Star Schema, Relationship Cardinality, SCD Type 2, Multi-Source ETL, dbt Core, ABC/VED Inventory Analytics, Excel",
+      "<strong>Databases & AI Tooling: </strong>Advanced SQL (MariaDB, MySQL, OracleDB, PostgreSQL) — Joins, CTEs, Window Functions, Views, Google Antigravity, Claude Code",
+      "<strong>Stakeholder Reporting: </strong>Executive Dashboard Walkthroughs, Cross-Departmental KPI Alignment, Visual Data Storytelling, Requirements Gathering"
     ],
-    "exp_role": "Data Analyst & BI Developer Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
-    "exp_bullets": [
-      "<strong>Enterprise Power BI Dashboard Architecture: </strong>Architected an executive statewide Power BI attendance dashboard across statewide public health facilities with hierarchical top-down drill-downs (District \u2192 Facility \u2192 Designation \u2192 Employee), custom DAX measures, and dynamic KPI cards tracking avg. work hours, attendance %, and missed logins.",
-      "<strong>Advanced DAX & Star Schema Modeling: </strong>Engineered a performant Star Schema data model with custom DAX time-intelligence and compliance-ratio measures, optimizing data refreshes and interactive filtering across large MariaDB employee datasets with full drill-through capability.",
-      "<strong>Multi-Source SQL/ETL Pipeline: </strong>Developed automated SQL identity-resolution workflows mapping AEBAS biometric attendance IDs to State Treasury payroll codes, closing a critical cross-departmental tracking gap and categorizing bonded doctors into actionable compliance tiers.",
-      "<strong>Supply Chain & Inventory Analytics: </strong>Conducted ABC, VED, and SDE inventory categorization analysis on essential drug catalogs in OracleDB, deploying interactive dashboards to Oracle Analytics Cloud (OAC) to guide procurement decisions across clinical departments.",
-      "<strong>Advanced Excel Auditing & Reconciliation: </strong>Created multi-source Excel validation models with Power Query and Power Pivot to verify database extract parity, eliminating discrepancies before publishing to Power BI Service."
-    ],
-    "projects": [
+    "experiences": [
       {
-        "name": "Proactive 5G Handover Prediction (Diffusion Models)",
-        "tools": "Python, PyTorch, GRU, DDPM, Scikit-learn",
-        "tag": "M.Tech Thesis \u2014 Predictive Analytics",
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
         "bullets": [
-          "Developed a GRU-conditioned diffusion model (DDPM/DDIM) to forecast radio signal degradation from multivariate spatiotemporal telemetry; addressed severe class imbalance via <strong>SMOTE + Tomek Links</strong> and attained a <strong>high-precision F1-score</strong> on failure classification."
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
         ]
       },
       {
-        "name": "AI vs. Human Text Classification Pipeline",
-        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers",
-        "tag": "Applied Machine Learning & NLP",
+        "title": "Power BI Developer & Data Analyst Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
         "bullets": [
-          "Designed and benchmarked dual NLP pipelines (BERT + XGBoost and hybrid Bi-LSTM/CNN/Transformer architecture) on large corpora, optimizing decision boundaries to achieve <strong>high-precision</strong> and <strong>high-recall</strong> benchmarks."
+          "Delivered executive attendance oversight across 33 districts via a <strong>6-page Power BI suite</strong> with 4-tier drill-downs (District to Individual) over MariaDB.",
+          "Standardized KPI tracking for hours, headcount, and absenteeism across 5 sub-departments by authoring DAX measures and Power Query transforms.",
+          "Eliminated payroll discrepancies, achieving <strong>100% data fidelity</strong>, by building SQL/ETL pipelines linking AEBAS biometric logs to Treasury codes.",
+          "Exposed compliance leakage via a <strong>3-tier defaulter risk model</strong> and unified e-Hospital OPD and payroll feeds into a Kimball Star Schema."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Production E-Commerce Data Warehouse & BI Stack",
+        "tools": "SQL (MSSQL, PostgreSQL), dbt Core, Apache Airflow, Metabase, Docker, Python",
+        "tag": "Kimball Star Schema & Automated ELT",
+        "bullets": [
+          "Enabled LTV and funnel reporting with <strong>100% dimensional integrity</strong> by engineering Kimball Star Schema marts and SCD Type 2 joins.",
+          "Guaranteed dashboard reliability, verified by <strong>213 automated dbt tests</strong>, by scheduling Airflow validation pipelines feeding Metabase BI views."
+        ]
+      },
+      {
+        "name": "Proactive 5G Telemetry & Failure Prediction",
+        "tools": "Python, PyTorch, Random Forest, SMOTE + Tomek Links, Power BI",
+        "tag": "M.Tech Thesis — Predictive Analytics",
+        "bullets": [
+          "Forecasted signal degradation, resolving a <strong>98%/2% class imbalance</strong>, by applying SMOTE + Tomek Links with a PyTorch diffusion model.",
+          "Prevented network failures, achieving a <strong>97.64% F1-score</strong>, by evaluating 50 simulated signal paths through a Random Forest policy."
         ]
       }
     ],
     "certs": [
-      "<strong>Microsoft Power BI Desktop for Business Intelligence (Udemy)</strong>  |  <strong>Qualified GATE (CS), 2024</strong>",
-      "<strong>SQL for Beginners & Database Design (Udemy)</strong>  |  <strong>IELTS Academic: 7.5 Band Score</strong>",
-      "<strong>Python for Data Science, AI & Development (Coursera)</strong>  |  <strong>Machine Learning (NPTEL)</strong>"
+      "Microsoft Power BI Desktop (Udemy) | <strong>GATE CS 2024</strong> Qualified",
+      "SQL & Database Design (Udemy) | Celonis Process Mining Foundations (Credly)",
+      "Python for Data Science & AI (Coursera) | IELTS Academic: 7.5 (CEFR C1)"
     ],
     "pdf": "assets/Rishi_Thakur_PowerBI_Data_Analyst_Resume.pdf",
     "docx": "assets/Rishi_Thakur_PowerBI_Data_Analyst_Resume.pdf",
     "md": "llms.txt"
   },
   "data_science": {
-    "track": "TRACK 05",
+    "track": "TRACK 06",
     "badge": "STATISTICAL & PREDICTIVE",
     "role": "Data Scientist",
-    "title": "Data Scientist | Statistical Inference & Predictive Analytics",
-    "summary": "Data Scientist with a strong quantitative foundation (M.Tech CSE, GATE CS qualified) and expertise in exploratory data analysis (EDA), statistical inference, machine learning, and predictive modeling. Proven track record handling severe class imbalances via SMOTE + Tomek Links and deploying predictive regression and classification pipelines. Adept at translating operational bottlenecks into rigorous statistical models and executive dashboards.",
+    "title": "Data Scientist",
+    "summary": "Data Scientist (M.Tech CSE, GATE CS) with quantitative foundations in EDA, statistical inference, class-imbalance resampling, and predictive modeling. Experienced converting public health and telemetry datasets into high-precision ML models, SQL pipelines, and Power BI dashboards.",
     "skills": [
-      "<strong>Machine Learning & Statistics: </strong>Machine Learning (Random Forest, XGBoost, KMeans, Logistic Regression), Feature Engineering, Resampling (SMOTE + Tomek Links), Hypothesis Testing, R², RMSE, F1-Score",
-      "<strong>Deep Learning, GenAI & AI Tools: </strong>Claude Code, Google Antigravity, Diffusion Models (DDPM/DDIM), Transformers, BERT Embeddings, PyTorch, TensorFlow, Scikit-learn",
-      "<strong>Programming & Data Systems: </strong>Python (Pandas, NumPy, Scikit-learn), Advanced SQL (Joins, CTEs, Window Functions), MySQL, MariaDB, OracleDB, Microsoft Power BI (DAX), Linux/Bash, Git"
+      "<strong>Statistics & Machine Learning: </strong>Random Forest, XGBoost, KMeans, Regression, Hypothesis Testing, Statistical Inference, SMOTE + Tomek Links, Feature Engineering",
+      "<strong>Deep Learning & NLP: </strong>Diffusion Models (DDPM/DDIM), GRU, Bi-LSTM, Transformers, Multi-Head Attention, BERT Embeddings, PyTorch, TensorFlow, Scikit-learn",
+      "<strong>Data Systems & AI Tooling: </strong>Python (Pandas, NumPy), Advanced SQL (MariaDB, OracleDB, PostgreSQL), Power BI (DAX), Google Antigravity, Claude Code",
+      "<strong>Data Storytelling: </strong>Executive Reporting, Statistical Interpretation for Non-Technical Stakeholders, Research Presentations, Cross-Functional Collaboration"
     ],
-    "exp_role": "Data Science & Analytics Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
+    "experiences": [
+      {
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
+        "bullets": [
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, executing Windows 11 diagnostics, root-cause triage, and reporting."
+        ]
+      },
+      {
+        "title": "Data Science & Analytics Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
+        "bullets": [
+          "Uncovered attendance and staffing anomalies across 33 districts, standardizing designation taxonomies, by running systematic EDA on MariaDB logs.",
+          "Established cross-agency ground-truth datasets, achieving <strong>100% data fidelity</strong>, by building SQL/ETL pipelines linking AEBAS IDs to Treasury codes.",
+          "Segmented non-compliant bonded doctors into a <strong>3-tier defaulter risk model</strong> by formulating statistical thresholds and SQL compliance logic.",
+          "Eliminated silos across 5 sub-departments and delivered a <strong>6-page Power BI dashboard</strong> (4-tier drill-downs) via e-Hospital schema reconciliation."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
     "exp_bullets": [
-      "<strong>Statewide Exploratory Data Analysis: </strong>Conducted exploratory data analysis (EDA) across statewide public health facilities on healthcare attendance records, addressing schema anomalies and duplicate designations.",
-      "<strong>Automated SQL/ETL Feature Pipeline: </strong>Engineered an automated SQL/ETL feature pipeline mapping AEBAS biometric IDs to State Treasury payroll codes, establishing cross-departmental ground-truth records.",
-      "<strong>Multi-Tier Risk Classification Model: </strong>Formulated a multi-tier risk classification model tracking bonded medical personnel across facilities, pinpointing critical compliance gaps.",
-      "<strong>Cross-Source Data Reconciliation: </strong>Reconciled disparate database schemas across MariaDB, State Treasury, and e-Hospital systems with 100% data fidelity.",
-      "<strong>Executive Power BI Dashboard: </strong>Architected an executive Power BI dashboard featuring hierarchical drill-downs (District → Facility → Designation → Individual) to present KPIs to leadership."
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, executing Windows 11 diagnostics, root-cause triage, and reporting."
     ],
     "projects": [
       {
         "name": "Proactive 5G Handover Prediction (Diffusion Models)",
-        "tools": "Python, PyTorch, GRU, DDPM/DDIM, Scikit-learn, Random Forest, SMOTE, Tomek Links",
+        "tools": "Python, PyTorch, GRU, DDPM/DDIM, Random Forest, SMOTE + Tomek Links",
         "tag": "M.Tech Thesis — Predictive Modeling & Telemetry",
         "bullets": [
-          "Architected a predictive engine pairing a <strong>GRU encoder</strong> with a <strong>Diffusion Model (DDPM/DDIM)</strong> simulating multiple trajectory paths to forecast signal degradation from multivariate spatiotemporal telemetry.",
-          "Resolved extreme <strong>telemetry class imbalance</strong> using a hybrid <strong>SMOTE + Tomek Links</strong> pipeline, implementing an ensemble Random Forest classifier to attain a <strong>high-precision F1-score</strong>."
+          "Forecasted 5G signal degradation under a severe <strong>98%/2% class imbalance</strong> by training a PyTorch GRU diffusion model with custom dual-masking loss and SMOTE + Tomek Links.",
+          "Prevented radio link dropouts, reaching a <strong>97.64% F1-score</strong>, by designing an explainable two-stage Random Forest policy across 50 simulated signal trajectories."
         ]
       },
       {
         "name": "AI vs. Human Text Classification Pipeline",
-        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, 1D-CNN, TensorFlow, Scikit-learn",
-        "tag": "Applied NLP & Deep Learning",
+        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, 1D-CNN, TensorFlow",
+        "tag": "Applied NLP & Statistical Text Mining",
         "bullets": [
-          "Engineered dual NLP classification architectures: extracted dense contextual sentence embeddings from pre-trained <strong>BERT</strong> paired with <strong>XGBoost</strong>, and constructed a deep hybrid Bi-LSTM/Transformer network.",
-          "Applied stratified cross-validation sampling, text normalization (NFKD), dropout (0.5), and dynamic learning rate decay, achieving <strong>high-precision</strong> and <strong>high-recall</strong> benchmarks in synthetic LLM classification."
+          "Separated synthetic LLM text from human corpora across 10,000+ samples at <strong>&lt;15ms latency</strong> by benchmarking BERT + XGBoost against a Bi-LSTM/Transformer hybrid.",
+          "Minimized false classifications, achieving <strong>99% Precision</strong>, <strong>98% Recall</strong>, and 0.98 ROC-AUC, by applying stratified 80/20 splits, NFKD normalization, and early stopping."
         ]
       }
     ],
     "certs": [
-      "<strong>Qualified GATE Computer Science (CS)</strong>, 2024",
-      "<strong>Python for Data Science & AI</strong> (Coursera)",
-      "<strong>Celonis Process Mining Foundations</strong> (Credly)",
-      "<strong>Microsoft Power BI for Business Intelligence</strong> (Udemy)",
-      "<strong>SQL for Beginners & Database Design</strong> (Udemy)",
-      "<strong>IELTS Academic:</strong> 7.5 Band Score"
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "Python for Data Science & AI (Coursera) | SQL & Database Design (Udemy)",
+      "Microsoft Power BI (Udemy) | Celonis Process Mining Foundations (Credly)"
     ],
     "pdf": "assets/Rishi_Thakur_Data_Science_Resume.pdf",
     "docx": "assets/Rishi_Thakur_Data_Science_Resume.pdf",
     "md": "llms.txt"
   },
   "ml_engineer": {
-    "track": "TRACK 06",
+    "track": "TRACK 07",
     "badge": "DEEP LEARNING & RESEARCH",
     "role": "Machine Learning Engineer",
-    "title": "Machine Learning Engineer | Deep Learning & Generative Models",
-    "summary": "Machine Learning Engineer with an advanced Computer Science foundation (M.Tech CSE, GATE CS qualified) and hands-on expertise building end-to-end deep learning, NLP, and predictive systems. Experienced developing generative diffusion models (DDPM/DDIM), recurrent sequence encoders (GRU, Bi-LSTM), and transformer classifiers (BERT + XGBoost). Specialized in handling severe class imbalance (SMOTE + Tomek Links), custom loss formulation, and low-latency inference.",
+    "title": "Machine Learning Engineer",
+    "summary": "Machine Learning Engineer (M.Tech CSE, GATE CS) specializing in deep generative modeling, NLP architectures, and imbalanced telemetry systems. Experienced building PyTorch diffusion models (DDPM/DDIM), recurrent encoders (GRU, Bi-LSTM), and BERT + XGBoost pipelines with sub-15ms latency.",
     "skills": [
-      "<strong>Deep Learning & Architectures: </strong>Diffusion Models (DDPM, DDIM), Recurrent Networks (GRU, Bi-LSTM), Transformers, Multi-Head Attention, BERT Embeddings, 1D-CNN, Random Forest, XGBoost",
-      "<strong>GenAI, LLMs & AI Tools: </strong>Claude Code, Google Antigravity, Prompt Engineering, Agentic Workflows, Hugging Face, PyTorch, TensorFlow, Scikit-learn, SMOTE + Tomek Links, Custom Loss Formulation",
-      "<strong>Data Engineering & SQL: </strong>Advanced SQL (CTEs, Window Functions, Joins), MySQL, MariaDB, Relational Schema Modeling, Python (NumPy, Pandas), Linux/Bash, Git/GitHub"
+      "<strong>Deep Learning & Modeling: </strong>Diffusion Models (DDPM, DDIM), GRU, Bi-LSTM, Transformers, Multi-Head Attention, BERT Embeddings, 1D-CNN, XGBoost, Random Forest",
+      "<strong>ML Frameworks & Methods: </strong>PyTorch, TensorFlow, Scikit-learn, Hugging Face, SMOTE + Tomek Links, Custom Dual-Masking Loss, Early Stopping, F1/ROC-AUC",
+      "<strong>Data Systems & AI Tooling: </strong>Python (NumPy, Pandas), Advanced SQL (MariaDB, OracleDB), Docker, Linux/Bash, Git, Google Antigravity, Claude Code",
+      "<strong>Engineering Communication: </strong>Model Explainability, Technical Writing, Research Presentations, Cross-Functional Collaboration, Agile Delivery"
     ],
-    "exp_role": "Machine Learning & Data Analyst Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
+    "experiences": [
+      {
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
+        "bullets": [
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, executing Windows 11 diagnostics, root-cause triage, and reporting."
+        ]
+      },
+      {
+        "title": "Machine Learning & Data Analyst Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
+        "bullets": [
+          "Unified healthcare attendance and payroll features across 33 districts, ensuring <strong>100% data fidelity</strong>, by building SQL/ETL pipelines in MariaDB.",
+          "Classified bonded officer compliance behaviors into a <strong>3-tier risk model</strong> by engineering rule-based scoring logic across Treasury payroll rosters.",
+          "Standardized noisy telemetry inputs across 5 sub-departments, removing duplicate designations, by applying categorical normalization and outlier checks.",
+          "Prevented cross-system feature mismatches across MariaDB and e-Hospital schemas and delivered a 6-page Power BI suite with NIC teams."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
     "exp_bullets": [
-      "<strong>Automated SQL/ETL Pipelines: </strong>Architected an automated SQL/ETL pipeline integrating biometric punch logs (AEBAS) with State Treasury payroll records across statewide public health facilities.",
-      "<strong>Predictive Risk Modeling: </strong>Engineered a multi-tier risk model classifying compliance behaviors among bonded personnel, resolving identity discrepancies across databases.",
-      "<strong>Preprocessing & Outlier Remediation: </strong>Conducted data preprocessing, outlier removal, and categorical normalization across disparate database architectures (MariaDB, OracleDB, e-Hospital APIs).",
-      "<strong>Feature Engineering with NIC: </strong>Partnered with National Informatics Centre (NIC) engineers to construct unified feature tables, maintaining 100% data integrity.",
-      "<strong>Interactive Power BI Delivery: </strong>Deployed an interactive Power BI dashboard with hierarchical drill-downs to visualize predictions and utilization metrics."
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, executing Windows 11 diagnostics, root-cause triage, and reporting."
     ],
     "projects": [
       {
         "name": "Proactive 5G Handover Prediction (Diffusion Models)",
-        "tools": "Python, PyTorch, GRU, DDPM/DDIM, Scikit-learn, Random Forest, SMOTE, Tomek Links",
-        "tag": "M.Tech Thesis — Deep Generative Modeling & Telemetry",
+        "tools": "Python, PyTorch, GRU, DDPM/DDIM, Random Forest, SMOTE + Tomek Links",
+        "tag": "M.Tech Thesis — Deep Generative Telemetry Engine",
         "bullets": [
-          "Architected a predictive decision engine pairing a <strong>GRU encoder</strong> with a <strong>Diffusion Model (DDPM/DDIM)</strong> simulating multiple trajectory paths to forecast signal drops from spatiotemporal telemetry.",
-          "Resolved severe <strong>telemetry class imbalance</strong> via <strong>SMOTE + Tomek Links</strong>, training a Random Forest policy with custom loss to attain a <strong>high-precision F1-score</strong>."
+          "Forecasted mmWave signal drops under a severe <strong>98%/2% class imbalance</strong> by training a conditional GRU + DDPM/DDIM model with custom dual-masking loss and SMOTE + Tomek Links.",
+          "Prevented radio link connection failures, achieving a <strong>97.64% F1-score</strong>, by deploying a two-stage Random Forest trigger policy over 50 sampled trajectories."
         ]
       },
       {
         "name": "AI vs. Human Text Classification Pipeline",
-        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, 1D-CNN, TensorFlow, Scikit-learn",
-        "tag": "Applied NLP & Deep Learning",
+        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, 1D-CNN, TensorFlow",
+        "tag": "Applied NLP & Low-Latency Inference",
         "bullets": [
-          "Constructed dual NLP classification pipelines extracting dense contextual sentence embeddings from pre-trained <strong>BERT</strong> with <strong>XGBoost</strong>, benchmarked against a deep Bi-LSTM/Transformer/1D-CNN network.",
-          "Applied stratified cross-validation sampling, text normalization (NFKD), dropout (0.5), and dynamic learning rate decay, achieving <strong>high-precision</strong> and <strong>high-recall</strong> benchmarks in synthetic LLM text detection."
+          "Classified synthetic LLM text across 10,000+ samples at <strong>&lt;15ms inference latency</strong> by pairing 768-dim BERT [CLS] embeddings with XGBoost and Bi-LSTM/1D-CNN hybrids.",
+          "Minimized false positive classifications, attaining <strong>99% Precision</strong>, <strong>98% Recall</strong>, and 0.98 ROC-AUC, by applying NFKD normalization, dropout (0.5), and LR decay."
         ]
       }
     ],
     "certs": [
-      "<strong>Qualified GATE Computer Science (CS)</strong>, 2024",
-      "<strong>Python for Data Science, AI & Development</strong> (Coursera)",
-      "<strong>SQL for Beginners & Database Design</strong> (Udemy)",
-      "<strong>Celonis Foundations</strong> & <strong>Process Management Foundations</strong> (Credly)",
-      "<strong>Microsoft Power BI Desktop for Business Intelligence</strong> (Udemy)",
-      "<strong>IELTS Academic:</strong> 7.5 Band Score"
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "Python for Data Science & AI (Coursera) | SQL & Database Design (Udemy)",
+      "Microsoft Power BI (Udemy) | Celonis Process Mining Foundations (Credly)"
     ],
     "pdf": "assets/Rishi_Thakur_ML_Engineer_Resume.pdf",
     "docx": "assets/Rishi_Thakur_ML_Engineer_Resume.pdf",
     "md": "llms.txt"
   },
   "mis_analyst": {
-    "track": "TRACK 07",
+    "track": "TRACK 08",
     "badge": "OPERATIONAL & AUDITING",
     "role": "MIS Analyst",
-    "title": "MIS Analyst | Management Reporting & Operational Automation",
-    "summary": "Detail-oriented MIS Analyst experienced in developing automated reporting systems, multi-source data reconciliation pipelines, and enterprise BI dashboards. Proven background resolving operational discrepancies across state-scale public databases, linking biometric attendance logs with State Treasury payroll records, and building recurring MIS reports across statewide public health facilities. Backed by M.Tech CSE, GATE CS qualification, Advanced Excel, SQL, and Power BI.",
+    "title": "MIS Analyst | MIS ANALYST | REPORTING & AUTOMATION",
+    "summary": "MIS Analyst (M.Tech CSE, GATE CS) experienced in automating recurring reporting packages, multi-source reconciliation, and BI dashboards. Demonstrated history linking biometric attendance with State Treasury payroll across 33 districts using Excel, SQL, Power BI, and AI workflows.",
     "skills": [
-      "<strong>Advanced Excel & MIS Reporting: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Dynamic Arrays, Pivot Tables, Power Pivot, Power Query, What-If Analysis, Conditional Formatting, Data Validation, Automated Templates, Periodic MIS)",
-      "<strong>Databases, Extraction & SQL: </strong>Advanced SQL (MySQL, MariaDB, OracleDB, T-SQL) — Joins, CTEs, Window Functions, Relational Modeling, Data Cleansing, Schema Reconciliation",
-      "<strong>BI, AI Tools & Modeling: </strong>Microsoft Power BI (DAX), Claude Code, Google Antigravity (AI-Assisted Formula Generation), Dimensional Star Schema, Celonis Process Mining, Python"
+      "<strong>Excel & MIS Automation: </strong>Advanced Excel (XLOOKUP, INDEX/MATCH, Pivot Tables, Power Query, What-If Analysis, Conditional Formatting, Automated MIS Packs)",
+      "<strong>Databases & Advanced SQL: </strong>Advanced SQL (MySQL, MariaDB, OracleDB, T-SQL) — Joins, CTEs, Window Functions, Data Cleansing, Schema Reconciliation",
+      "<strong>BI, Modeling & AI Tooling: </strong>Microsoft Power BI (DAX), Kimball Star Schema, Celonis Process Mining, Python (Pandas), Google Antigravity, Claude Code",
+      "<strong>Executive Reporting: </strong>Variance Briefings, Cross-Departmental Updates, Standard Operating Procedures (SOPs), Stakeholder Presentations"
     ],
-    "exp_role": "MIS & Data Analyst Intern | Chhattisgarh Infotech Promotion Society (CHiPS)",
-    "exp_bullets": [
-      "<strong>Automated Statewide MIS Workflows: </strong>Automated recurring MIS reporting workflows across statewide public health facilities, consolidating attendance and payroll records into structured management reporting packages.",
-      "<strong>SQL/ETL Reconciliation Pipeline: </strong>Engineered an automated SQL/ETL reconciliation pipeline mapping AEBAS biometric punch IDs to State Treasury payroll records, closing a critical audit gap with 100% data fidelity.",
-      "<strong>Multi-Tier Compliance Risk Model: </strong>Formulated a multi-tier compliance risk model in Excel and SQL classifying non-compliant bonded personnel, enabling leadership to initiate targeted recoveries.",
-      "<strong>Multi-Source Schema Consolidation: </strong>Reconciled disparate backend database schemas across MariaDB, State Treasury, and National Next-Gen e-Hospital systems, harmonizing staff IDs and OPD operational logs.",
-      "<strong>Executive Reporting Suite: </strong>Designed an executive Power BI reporting suite with hierarchical drill-downs (District → Facility → Designation → Individual) tracking core KPIs."
-    ],
-    "projects": [
+    "experiences": [
       {
-        "name": "Proactive Risk Prediction & AI Decision Engine",
-        "tools": "Python, PyTorch, Scikit-learn, Random Forest, SMOTE, Tomek Links, Excel",
-        "tag": "Predictive Analytics & Telemetry",
+        "title": "Associate Analyst (Deloitte USI)",
+        "company": "<strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+        "dept": "Deloitte Consulting India (Full-time)",
+        "dates": "Bengaluru, India | 11/2026 – Present",
         "bullets": [
-          "Built an automated predictive decision model forecasting signal degradation from multivariate spatiotemporal telemetry, addressing severe class imbalance via SMOTE + Tomek Links.",
-          "Integrated an ensemble Random Forest policy evaluating multiple diffusion trajectories, achieving high-precision predictive performance to proactively prevent operational bottlenecks."
+          "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
         ]
       },
       {
-        "name": "Career-Ops Autonomous Job Acquisition Bot",
-        "tools": "Python, Playwright, OpenXML, REST APIs, Regex Engine",
-        "tag": "Automation & ETL Pipeline",
+        "title": "MIS & Data Analyst Intern",
+        "company": "Chhattisgarh Infotech Promotion Society (CHiPS)",
+        "dept": "Dept. of Health & Family Welfare, Govt. Of Chhattisgarh",
+        "dates": "Raipur, India | 06/2025 – 03/2026",
         "bullets": [
-          "Constructed a pure-Python OpenXML spreadsheet engine (zero pip dependencies) and link liveness auditor scanning direct enterprise ATS endpoints to automate data ingestion and application tracking."
+          "Automated recurring attendance MIS reporting across 33 districts, replacing manual spreadsheets, by building SQL extraction and Excel templates.",
+          "Closed a statewide payroll audit gap, achieving <strong>100% data fidelity</strong>, by building SQL/ETL pipelines mapping AEBAS biometric IDs to Treasury codes.",
+          "Tracked non-compliant bonded staff via a <strong>3-tier defaulter risk model</strong> by combining Excel lookup matrices with multi-table SQL queries.",
+          "Harmonized records across 5 sub-departments (DHS, DME, CGMSCL, Ayush, CFD) and delivered a <strong>6-page Power BI suite</strong> (4-tier drill-downs) in DAX."
+        ]
+      }
+    ],
+    "exp_role": "Associate Analyst (Deloitte USI) | <strong>Source One Management Services Pvt. Ltd.</strong> (Deployed at <strong>Deloitte USI</strong>)",
+    "exp_bullets": [
+      "Supporting global enterprise IT service operations and incident analytics at Deloitte USI, analyzing operational ticket trends and enterprise diagnostics."
+    ],
+    "projects": [
+      {
+        "name": "Telemetry Monitoring & Service Outage Forecasting",
+        "tools": "Python, PyTorch, Scikit-learn, Random Forest, SMOTE + Tomek Links, Excel",
+        "tag": "Operational Telemetry Analytics",
+        "bullets": [
+          "Forecasted operational signal degradation, resolving a <strong>98%/2% class imbalance</strong>, by building a predictive telemetry pipeline with SMOTE + Tomek Links resampling.",
+          "Prevented critical service interruptions, achieving a <strong>97.64% F1-score</strong>, by evaluating 50 simulated signal trajectories through an ensemble Random Forest policy."
+        ]
+      },
+      {
+        "name": "AI vs. Human Text Classification Pipeline",
+        "tools": "Python, BERT, XGBoost, Bi-LSTM, Transformers, 1D-CNN, Scikit-learn",
+        "tag": "Applied NLP & Verification Analytics",
+        "bullets": [
+          "Automated text authenticity screening across 10,000+ samples at <strong>&lt;15ms latency</strong> per sample by pairing 768-dim BERT [CLS] embeddings with XGBoost.",
+          "Eliminated verification errors, achieving <strong>99% Precision</strong> and <strong>98% Recall</strong>, by applying NFKD text normalization, early stopping, and learning rate schedules."
         ]
       }
     ],
     "certs": [
-      "<strong>Advanced Excel for Data Analytics</strong> (Udemy)",
-      "<strong>SQL for Beginners & Database Design</strong> (Udemy)",
-      "<strong>Microsoft Power BI Desktop for Business Intelligence</strong> (Udemy)",
-      "<strong>Python for Data Science, AI & Development</strong> (Coursera)",
-      "<strong>Qualified GATE Computer Science (CS)</strong>, 2024",
-      "<strong>IELTS Academic:</strong> 7.5 Band Score"
+      "<strong>GATE CS 2024</strong> Qualified | IELTS Academic: 7.5 (CEFR C1)",
+      "Microsoft Power BI (Udemy) | SQL & Database Design (Udemy)",
+      "Python for Data Science & AI (Coursera) | Celonis Process Mining Foundations (Credly)"
     ],
     "pdf": "assets/Rishi_Thakur_MIS_Analyst_Resume.pdf",
     "docx": "assets/Rishi_Thakur_MIS_Analyst_Resume.pdf",

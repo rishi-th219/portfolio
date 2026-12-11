@@ -4,6 +4,8 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   setupNavScroll();
+  setupProcessStackScale();
+  setupFinaleScrub();
   setupCustomCursor();
   setupMobileDrawer();
   setupScrollReveals();
@@ -17,17 +19,33 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // -----------------------------------------------------------------------------
-// 1. Frosted Navigation Bar & Footer Blur Overlay Handling
+// 1. Frosted Navigation Bar, Scroll Progress & Hero Parallax
 // -----------------------------------------------------------------------------
 function setupNavScroll() {
   const nav = document.getElementById("siteNav");
+  const progressBar = document.getElementById("scrollProgress");
+  const heroCenter = document.getElementById("heroCenterpiece");
   const blurOverlay = document.getElementById("blurOverlay");
   const footer = document.getElementById("siteFooter");
   if (!nav) return;
 
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let rafPending = false;
+
   const updateScrollState = () => {
-    const scrolled = window.scrollY > 24;
-    nav.classList.toggle("is-scrolled", scrolled);
+    rafPending = false;
+    const y = window.scrollY;
+    nav.classList.toggle("is-scrolled", y > 24);
+
+    if (progressBar) {
+      const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const ratio = Math.min(1, Math.max(0, y / docHeight));
+      progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    }
+
+    if (heroCenter && !prefersReduced && y < window.innerHeight * 1.1) {
+      heroCenter.style.transform = `translate3d(0, ${(y * 0.16).toFixed(1)}px, 0)`;
+    }
 
     if (blurOverlay && footer) {
       const footerTop = footer.getBoundingClientRect().top;
@@ -35,8 +53,76 @@ function setupNavScroll() {
     }
   };
 
-  window.addEventListener("scroll", updateScrollState, { passive: true });
+  window.addEventListener("scroll", () => {
+    if (!rafPending) {
+      rafPending = true;
+      requestAnimationFrame(updateScrollState);
+    }
+  }, { passive: true });
   updateScrollState();
+}
+
+// -----------------------------------------------------------------------------
+// 1B. Scroll-Linked Sticky Process Card Stack Scale-Down (#process)
+// -----------------------------------------------------------------------------
+function setupProcessStackScale() {
+  const cards = Array.from(document.querySelectorAll(".process-card"));
+  if (cards.length < 2) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  let rafPending = false;
+  const updateCards = () => {
+    rafPending = false;
+    cards.forEach((card, i) => {
+      if (i === cards.length - 1) return;
+      const nextRect = cards[i + 1].getBoundingClientRect();
+      const cardRect = card.getBoundingClientRect();
+      const overlapStart = cardRect.top + cardRect.height;
+      const progress = Math.min(1, Math.max(0, (overlapStart - nextRect.top) / Math.max(1, cardRect.height * 0.85)));
+      const scale = 1 - progress * (0.04 + (cards.length - 1 - i) * 0.015);
+      const opacity = 1 - progress * 0.16;
+      card.style.transform = `scale(${scale.toFixed(4)})`;
+      card.style.opacity = opacity.toFixed(3);
+    });
+  };
+
+  window.addEventListener("scroll", () => {
+    if (!rafPending) {
+      rafPending = true;
+      requestAnimationFrame(updateCards);
+    }
+  }, { passive: true });
+  updateCards();
+}
+
+// -----------------------------------------------------------------------------
+// 1C. Finale Sticky Canvas Gentle Scale Scrub (#contact)
+// -----------------------------------------------------------------------------
+function setupFinaleScrub() {
+  const wrap = document.getElementById("contact");
+  const inner = wrap ? wrap.querySelector(".finale-sticky-canvas > div") : null;
+  if (!wrap || !inner) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  let rafPending = false;
+  const updateFinale = () => {
+    rafPending = false;
+    const rect = wrap.getBoundingClientRect();
+    const vh = window.innerHeight || 1;
+    const progress = Math.min(1, Math.max(0, (vh - rect.top) / (vh * 1.1)));
+    const scale = 0.94 + progress * 0.06;
+    const opacity = 0.4 + progress * 0.6;
+    inner.style.transform = `scale(${scale.toFixed(4)})`;
+    inner.style.opacity = opacity.toFixed(3);
+  };
+
+  window.addEventListener("scroll", () => {
+    if (!rafPending) {
+      rafPending = true;
+      requestAnimationFrame(updateFinale);
+    }
+  }, { passive: true });
+  updateFinale();
 }
 
 // -----------------------------------------------------------------------------
@@ -314,18 +400,38 @@ function setupResumeModal() {
 
         <div class="space-y-3">
           <h3 class="text-xs font-mono-code uppercase tracking-wider text-[#006b58] font-medium border-b border-black/10 pb-1">Professional Experience</h3>
-          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-            <span class="font-medium text-[#111111] text-sm">${r.exp_role || "Data Analyst & BI Developer Intern"}</span>
-            <span class="text-xs font-mono-code text-[#5a5a5a]">06/2025 – 03/2026</span>
-          </div>
-          <ul class="space-y-1.5 pl-1">
-            ${Array.isArray(r.exp_bullets) ? r.exp_bullets.map(b => `
-              <li class="flex items-start gap-2 text-xs sm:text-sm text-[#111111] leading-relaxed">
-                <i class="ph ph-dot text-[#006b58] text-base select-none"></i>
-                <span>${b}</span>
-              </li>
-            `).join("") : ""}
-          </ul>
+          ${Array.isArray(r.experiences) && r.experiences.length ? r.experiences.map(exp => `
+            <div class="space-y-1.5 pb-2">
+              <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                <div>
+                  <span class="font-medium text-[#111111] text-sm">${exp.title}</span>
+                  <span class="text-xs text-[#5a5a5a] block sm:inline sm:ml-1.5">· ${exp.company}${exp.dept ? ` (${exp.dept})` : ""}</span>
+                </div>
+                <span class="text-xs font-mono-code text-[#5a5a5a] shrink-0">${exp.dates || ""}</span>
+              </div>
+              <ul class="space-y-1.5 pl-1">
+                ${Array.isArray(exp.bullets) ? exp.bullets.map(b => `
+                  <li class="flex items-start gap-2 text-xs sm:text-sm text-[#111111] leading-relaxed">
+                    <i class="ph ph-dot text-[#006b58] text-base select-none"></i>
+                    <span>${b}</span>
+                  </li>
+                `).join("") : ""}
+              </ul>
+            </div>
+          `).join("") : `
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <span class="font-medium text-[#111111] text-sm">${r.exp_role || "Data Analyst & BI Developer Intern"}</span>
+              <span class="text-xs font-mono-code text-[#5a5a5a]">06/2025 – 03/2026</span>
+            </div>
+            <ul class="space-y-1.5 pl-1">
+              ${Array.isArray(r.exp_bullets) ? r.exp_bullets.map(b => `
+                <li class="flex items-start gap-2 text-xs sm:text-sm text-[#111111] leading-relaxed">
+                  <i class="ph ph-dot text-[#006b58] text-base select-none"></i>
+                  <span>${b}</span>
+                </li>
+              `).join("") : ""}
+            </ul>
+          `}
         </div>
 
         ${Array.isArray(r.projects) && r.projects.length ? `
@@ -364,8 +470,9 @@ function setupResumeModal() {
               <span><strong class="text-[#111111]">B.Tech in Computer Science &amp; Engineering</strong> (Amity University Chhattisgarh)</span>
               <span class="font-mono-code text-[#5a5a5a]"><strong class="text-[#111111]">CGPA: 7.71</strong> • 2019–2023</span>
             </div>
-            <div class="pt-1 text-[#5a5a5a]">
-              <strong class="text-[#111111]">Accreditations:</strong> GATE CS 2024 Qualified • IELTS Academic Band 7.5 (C1) • Upskilling: AWS Cloud &amp; Data Engineer Associate
+            <div class="pt-1 space-y-1 text-[#5a5a5a]">
+              ${Array.isArray(r.certs) && r.certs.length ? r.certs.map(c => `<div>• ${c}</div>`).join("") : `<div><strong class="text-[#111111]">Accreditations:</strong> GATE CS 2024 Qualified • IELTS Academic Band 7.5 (C1)</div>`}
+              <div class="pt-1 text-[#006b58] font-medium">Active Upskilling: AWS Cloud Practitioner (CLF-C02) &amp; AWS Data Engineer Associate (DEA-C01)</div>
             </div>
           </div>
         </div>
